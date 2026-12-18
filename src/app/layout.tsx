@@ -14,6 +14,9 @@ export const metadata: Metadata = {
     template: "%s — Portfolio",
   },
   description: "Personal portfolio built with Next.js and Sanity.",
+  verification: {
+    google: "fnMbXnIq21H6z8QGrrWhuzASyDIfrO58bFco6QRbm3c",
+  },
 };
 
 export const viewport: Viewport = {
