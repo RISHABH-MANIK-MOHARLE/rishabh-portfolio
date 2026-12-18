@@ -593,6 +593,7 @@ h1, h2, h3, h4, h5, h6 {
   display: inline-block;
   font-size: 15px;
   font-weight: 500;
+  line-height: 1.2;
   letter-spacing: -0.02em;
   color: var(--neutral-300);
   overflow: hidden;
@@ -600,14 +601,21 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .site-nav a .swap {
-  display: block;
+  display: inline-block;
+  height: 1.2em;
+  overflow: hidden;
+  vertical-align: bottom;
   transition: transform 0.35s var(--ease-out);
 }
 
-.site-nav a .swap span { display: block; }
+.site-nav a .swap span {
+  display: block;
+  height: 1.2em;
+  line-height: 1.2em;
+}
 
 .site-nav a:hover { color: var(--neutral-0); }
-.site-nav a:hover .swap { transform: translateY(-50%); }
+.site-nav a:hover .swap { transform: translateY(-1.2em); }
 
 .site-nav a .num {
   font-size: 11px;
